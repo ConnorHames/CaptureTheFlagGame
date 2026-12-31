@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: WetAsphalt
+  m_Shader: {fileID: 4800000, guid: cf826a385685a81d9bc1c659c036a608, type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 4ccc579f16896eb08daf86dc633a4556, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _HeightMap:
+        m_Texture: {fileID: 2800000, guid: b6c8c602cc831bdc5740341adfb4b9c2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskMap:
+        m_Texture: {fileID: 2800000, guid: d43c64174fa53edb23935614a2b4d640, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NoiseTex:
+        m_Texture: {fileID: 2800000, guid: 312332f0b525d20937a4e227ae61566f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: da43814cd0a648239cf982ac34cbe586, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _FadeDistance: 14
+    - _GrainDensity: 1300
+    - _GrainStrength: 0.22
+    - _Lines: 1
+    - _MacroSize: 9
+    - _MacroStrength: 0.5
+    - _MaxSteps: 28
+    - _MinSteps: 8
+    - _NormalStrength: 1
+    - _POMAmplitude: 0.0036
+    - _PuddleLevel: 0.46
+    - _PuddleSoftness: 0.10
+    - _StoneDensity: 420
+    - _TileMetres: 2.5
+    - _Wetness: 0.55
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
