@@ -4,8 +4,6 @@ A 3D multiplayer capture the flag shooter made in Unity. Two teams, red and blue
 
 **My main work on this project was the networking and the bullet recognition (hit detection).**
 
-[Watch the demo video](https://ctl2.uwindsor.ca/vidlinks/3DAC6A56B67625DE.html)
-
 ## Screenshots
 
 | | |
